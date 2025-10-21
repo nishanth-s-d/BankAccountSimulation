@@ -20,7 +20,3 @@ Multiple threads perform deposit and withdrawal operations on a shared bank acco
 - Language: **C++17**
 - Libraries: `<thread>`, `<mutex>`, `<memory>`, `<vector>`, `<chrono>`
 
----
-
-## 📂 Project Structure
-
